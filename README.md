@@ -1,6 +1,6 @@
 # DisAI Amplified
 
-The repository is set up to share some of the research artifacts of the DisAI AMPLIFIED project.
+The repository is set up to share some of the research artifacts of the [DisAI AMPLIFIED](https://kinit.sk/project/disai-amplified/) project.
 
 Models:
 - [Qwen2.5_VL_FT_for_retrieval_MSCOCO](https://drive.google.com/drive/folders/1Yl8w2HbVRtCGa7uJrOGTzqaQrmhqckm2?usp=drive_link) 
