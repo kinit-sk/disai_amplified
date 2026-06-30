@@ -1,4 +1,4 @@
-# DisAI Amplified
+# DisAI Amplified Research Artifacts
 
 The repository is set up to share some of the research artifacts of the [DisAI AMPLIFIED](https://kinit.sk/project/disai-amplified/) project.
 
